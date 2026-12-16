@@ -1,7 +1,7 @@
 {
     "common": {
         "name": "laundrylens",
-        "version": "0.7.3",
+        "version": "0.7.4-bb.1",
         "news": {
             "0.7.3": {
                 "en": "Fix: dryer anti-crease phase caused false starts when the cycle did not end with a clean power drop. Changed: suggested settings only when cycles were split or very short, and not again for old cycles. New: delete button in the review list.",
